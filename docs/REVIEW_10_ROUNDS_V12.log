@@ -1,0 +1,35 @@
+Laravel Visual Docs v12 — strict final review
+Suite per round:
+- validate.js
+- content-quality.js
+- similarity.js
+- similarity-semantic.js
+- ui-contract.js
+- review-v11.js
+- review-v12.js
+
+Round 1 PASS
+Round 2 PASS
+Round 3 PASS
+Round 4 PASS
+Round 5 PASS
+Round 6 PASS
+Round 7 PASS (restarted from beginning after the first long-running batch hit the execution timeout)
+Round 8 PASS
+Round 9 PASS
+Round 10 PASS
+
+Final metrics repeated by the strict gates:
+- 90 pages; 69 official Laravel 13 pages
+- 104 code samples; 270 visuals; 499 glossary terms
+- 802 topic/code blocks; 0 exact duplicates; 0 near-duplicates >= 0.70
+- semantic section pairs >= 0.48: 0
+- visible exact duplicates across pages: 0
+- shared 10-word phrase across 3+ pages: 0
+- max section similarity: 0.381
+- 3,038 questions + 3,038 answers
+- max cross-page question similarity: 0.450 (release threshold < 0.46)
+- max cross-page answer similarity: 0.381 (release threshold < 0.40)
+- internal LVD identifiers: forbidden / 0
+- all answer-bearing exercises are collapsed by default
+- JavaScript syntax check: PASS

@@ -1,0 +1,70 @@
+=== V11 STRICT ROUND 1 ===
+v11 pages=90; exactDup=0; maxSectionSimilarity=0.381 adapter-pattern <> strategy-pattern
+PASS review-v11
+PASS: 69 official pages meet deep-content, per-topic source, 3-visual, code, and within-page repetition gates.
+PASS: navigation + mastery + official links + light-mode code contrast contracts.
+V8 PASS: 69 official pages; 499 glossary terms; full-width/sticky TOC/SVG caret/CSS integrity pass; max deepDive similarity=0.38; max deep-section similarity=0.29 (database-getting-started/Mental model — nắm đúng bản chất <> mongodb/Mental model — nắm đúng bản chất).
+ROUND 1 PASS
+=== V11 STRICT ROUND 2 ===
+v11 pages=90; exactDup=0; maxSectionSimilarity=0.381 adapter-pattern <> strategy-pattern
+PASS review-v11
+PASS: 69 official pages meet deep-content, per-topic source, 3-visual, code, and within-page repetition gates.
+PASS: navigation + mastery + official links + light-mode code contrast contracts.
+V8 PASS: 69 official pages; 499 glossary terms; full-width/sticky TOC/SVG caret/CSS integrity pass; max deepDive similarity=0.38; max deep-section similarity=0.29 (database-getting-started/Mental model — nắm đúng bản chất <> mongodb/Mental model — nắm đúng bản chất).
+ROUND 2 PASS
+=== V11 STRICT ROUND 3 ===
+v11 pages=90; exactDup=0; maxSectionSimilarity=0.381 adapter-pattern <> strategy-pattern
+PASS review-v11
+PASS: 69 official pages meet deep-content, per-topic source, 3-visual, code, and within-page repetition gates.
+PASS: navigation + mastery + official links + light-mode code contrast contracts.
+V8 PASS: 69 official pages; 499 glossary terms; full-width/sticky TOC/SVG caret/CSS integrity pass; max deepDive similarity=0.38; max deep-section similarity=0.29 (database-getting-started/Mental model — nắm đúng bản chất <> mongodb/Mental model — nắm đúng bản chất).
+ROUND 3 PASS
+=== V11 STRICT ROUND 4 ===
+v11 pages=90; exactDup=0; maxSectionSimilarity=0.381 adapter-pattern <> strategy-pattern
+PASS review-v11
+PASS: 69 official pages meet deep-content, per-topic source, 3-visual, code, and within-page repetition gates.
+PASS: navigation + mastery + official links + light-mode code contrast contracts.
+V8 PASS: 69 official pages; 499 glossary terms; full-width/sticky TOC/SVG caret/CSS integrity pass; max deepDive similarity=0.38; max deep-section similarity=0.29 (database-getting-started/Mental model — nắm đúng bản chất <> mongodb/Mental model — nắm đúng bản chất).
+ROUND 4 PASS
+=== V11 STRICT ROUND 5 ===
+v11 pages=90; exactDup=0; maxSectionSimilarity=0.381 adapter-pattern <> strategy-pattern
+PASS review-v11
+PASS: 69 official pages meet deep-content, per-topic source, 3-visual, code, and within-page repetition gates.
+PASS: navigation + mastery + official links + light-mode code contrast contracts.
+V8 PASS: 69 official pages; 499 glossary terms; full-width/sticky TOC/SVG caret/CSS integrity pass; max deepDive similarity=0.38; max deep-section similarity=0.29 (database-getting-started/Mental model — nắm đúng bản chất <> mongodb/Mental model — nắm đúng bản chất).
+ROUND 5 PASS
+=== V11 STRICT ROUND 6 ===
+v11 pages=90; exactDup=0; maxSectionSimilarity=0.381 adapter-pattern <> strategy-pattern
+PASS review-v11
+PASS: 69 official pages meet deep-content, per-topic source, 3-visual, code, and within-page repetition gates.
+PASS: navigation + mastery + official links + light-mode code contrast contracts.
+V8 PASS: 69 official pages; 499 glossary terms; full-width/sticky TOC/SVG caret/CSS integrity pass; max deepDive similarity=0.38; max deep-section similarity=0.29 (database-getting-started/Mental model — nắm đúng bản chất <> mongodb/Mental model — nắm đúng bản chất).
+ROUND 6 PASS
+=== V11 STRICT ROUND 7 ===
+v11 pages=90; exactDup=0; maxSectionSimilarity=0.381 adapter-pattern <> strategy-pattern
+PASS review-v11
+PASS: 69 official pages meet deep-content, per-topic source, 3-visual, code, and within-page repetition gates.
+PASS: navigation + mastery + official links + light-mode code contrast contracts.
+V8 PASS: 69 official pages; 499 glossary terms; full-width/sticky TOC/SVG caret/CSS integrity pass; max deepDive similarity=0.38; max deep-section similarity=0.29 (database-getting-started/Mental model — nắm đúng bản chất <> mongodb/Mental model — nắm đúng bản chất).
+ROUND 7 PASS
+=== V11 STRICT ROUND 8 ===
+v11 pages=90; exactDup=0; maxSectionSimilarity=0.381 adapter-pattern <> strategy-pattern
+PASS review-v11
+PASS: 69 official pages meet deep-content, per-topic source, 3-visual, code, and within-page repetition gates.
+PASS: navigation + mastery + official links + light-mode code contrast contracts.
+V8 PASS: 69 official pages; 499 glossary terms; full-width/sticky TOC/SVG caret/CSS integrity pass; max deepDive similarity=0.38; max deep-section similarity=0.29 (database-getting-started/Mental model — nắm đúng bản chất <> mongodb/Mental model — nắm đúng bản chất).
+ROUND 8 PASS
+=== V11 STRICT ROUND 9 ===
+v11 pages=90; exactDup=0; maxSectionSimilarity=0.381 adapter-pattern <> strategy-pattern
+PASS review-v11
+PASS: 69 official pages meet deep-content, per-topic source, 3-visual, code, and within-page repetition gates.
+PASS: navigation + mastery + official links + light-mode code contrast contracts.
+V8 PASS: 69 official pages; 499 glossary terms; full-width/sticky TOC/SVG caret/CSS integrity pass; max deepDive similarity=0.38; max deep-section similarity=0.29 (database-getting-started/Mental model — nắm đúng bản chất <> mongodb/Mental model — nắm đúng bản chất).
+ROUND 9 PASS
+=== V11 STRICT ROUND 10 ===
+v11 pages=90; exactDup=0; maxSectionSimilarity=0.381 adapter-pattern <> strategy-pattern
+PASS review-v11
+PASS: 69 official pages meet deep-content, per-topic source, 3-visual, code, and within-page repetition gates.
+PASS: navigation + mastery + official links + light-mode code contrast contracts.
+V8 PASS: 69 official pages; 499 glossary terms; full-width/sticky TOC/SVG caret/CSS integrity pass; max deepDive similarity=0.38; max deep-section similarity=0.29 (database-getting-started/Mental model — nắm đúng bản chất <> mongodb/Mental model — nắm đúng bản chất).
+ROUND 10 PASS

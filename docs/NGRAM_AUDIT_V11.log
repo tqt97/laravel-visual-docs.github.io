@@ -1,0 +1,43 @@
+
+N=6 repeated grams across >=3 pages: 42
+125 kiem tra output side effect cua :: authorization:interviewA.9 | authorization:explainA.2 | authorization:case.0.interview | authorization:case.1.interview
+90 mechanism nao quyet inh behavior nay :: action-pattern:interviewQ.0 | adapter-pattern:interviewQ.0 | ai-sdk:interviewQ.0 | animation-grammar:interviewQ.0
+90 owner nao giu state hoac decision :: action-pattern:interviewQ.1 | adapter-pattern:interviewQ.1 | ai-sdk:interviewQ.1 | animation-grammar:interviewQ.1
+90 failure nao can tai hien truoc :: action-pattern:interviewQ.2 | adapter-pattern:interviewQ.2 | ai-sdk:interviewQ.2 | animation-grammar:interviewQ.2
+90 trace nao bat au tai api :: action-pattern:interviewQ.3 | adapter-pattern:interviewQ.3 | ai-sdk:interviewQ.3 | animation-grammar:interviewQ.3
+90 nao bat au tai api seam :: action-pattern:interviewQ.3 | adapter-pattern:interviewQ.3 | ai-sdk:interviewQ.3 | animation-grammar:interviewQ.3
+90 evidence nao bac bo hypothesis au :: action-pattern:interviewQ.4 | adapter-pattern:interviewQ.4 | ai-sdk:interviewQ.4 | animation-grammar:interviewQ.4
+90 nao bac bo hypothesis au tien :: action-pattern:interviewQ.4 | adapter-pattern:interviewQ.4 | ai-sdk:interviewQ.4 | animation-grammar:interviewQ.4
+90 application code co the xuyen boundary :: action-pattern:interviewQ.5 | adapter-pattern:interviewQ.5 | ai-sdk:interviewQ.5 | animation-grammar:interviewQ.5
+90 code co the xuyen boundary o :: action-pattern:interviewQ.5 | adapter-pattern:interviewQ.5 | ai-sdk:interviewQ.5 | animation-grammar:interviewQ.5
+90 co the xuyen boundary o au :: action-pattern:interviewQ.5 | adapter-pattern:interviewQ.5 | ai-sdk:interviewQ.5 | animation-grammar:interviewQ.5
+90 regression nao khoa failure quan trong :: action-pattern:interviewQ.6 | adapter-pattern:interviewQ.6 | ai-sdk:interviewQ.6 | animation-grammar:interviewQ.6
+90 nao khoa failure quan trong nhat :: action-pattern:interviewQ.6 | adapter-pattern:interviewQ.6 | ai-sdk:interviewQ.6 | animation-grammar:interviewQ.6
+90 khi nao direct framework use tot :: action-pattern:interviewQ.7 | adapter-pattern:interviewQ.7 | ai-sdk:interviewQ.7 | animation-grammar:interviewQ.7
+90 nao direct framework use tot hon :: action-pattern:interviewQ.7 | adapter-pattern:interviewQ.7 | ai-sdk:interviewQ.7 | animation-grammar:interviewQ.7
+90 direct framework use tot hon abstraction :: action-pattern:interviewQ.7 | adapter-pattern:interviewQ.7 | ai-sdk:interviewQ.7 | animation-grammar:interviewQ.7
+90 production signal nao khien ban oi :: action-pattern:interviewQ.8 | adapter-pattern:interviewQ.8 | ai-sdk:interviewQ.8 | animation-grammar:interviewQ.8
+90 signal nao khien ban oi decision :: action-pattern:interviewQ.8 | adapter-pattern:interviewQ.8 | ai-sdk:interviewQ.8 | animation-grammar:interviewQ.8
+90 day concept nay bang mot memory :: action-pattern:interviewQ.9 | adapter-pattern:interviewQ.9 | ai-sdk:interviewQ.9 | animation-grammar:interviewQ.9
+90 concept nay bang mot memory cue :: action-pattern:interviewQ.9 | adapter-pattern:interviewQ.9 | ai-sdk:interviewQ.9 | animation-grammar:interviewQ.9
+90 mechanism noi api seam the nao :: action-pattern:explainQ.0 | adapter-pattern:explainQ.0 | ai-sdk:explainQ.0 | animation-grammar:explainQ.0
+90 iem debug kho nhat o au :: action-pattern:cpQ.1 | adapter-pattern:cpQ.1 | ai-sdk:cpQ.1 | animation-grammar:cpQ.1
+42 runtime map entry point transport caller :: action-pattern:sections.1.Mechanism — framework thực sự làm gì | action-pattern:advanced.runtimeTrace | adapter-pattern:sections.1.Mechanism — framework thực sự làm gì | adapter-pattern:advanced.runtimeTrace
+42 map entry point transport caller boundary :: action-pattern:sections.1.Mechanism — framework thực sự làm gì | action-pattern:advanced.runtimeTrace | adapter-pattern:sections.1.Mechanism — framework thực sự làm gì | adapter-pattern:advanced.runtimeTrace
+21 collaborator framework infrastructure observable outcome state :: action-pattern:advanced.runtimeTrace | adapter-pattern:advanced.runtimeTrace | animation-grammar:advanced.runtimeTrace | architecture-evolution:advanced.runtimeTrace
+21 framework infrastructure observable outcome state response :: action-pattern:advanced.runtimeTrace | adapter-pattern:advanced.runtimeTrace | animation-grammar:advanced.runtimeTrace | architecture-evolution:advanced.runtimeTrace
+21 infrastructure observable outcome state response decision :: action-pattern:advanced.runtimeTrace | adapter-pattern:advanced.runtimeTrace | animation-grammar:advanced.runtimeTrace | architecture-evolution:advanced.runtimeTrace
+18 assertions kiem tra output side effect :: console-tests:sections.0.Mental model — nắm đúng bản chất | console-tests:interviewA.9 | console-tests:explainA.2 | console-tests:case.0.interview
+11 tra output side effect cua eloquent :: eloquent-getting-started:interviewA.9 | eloquent-getting-started:explainA.2 | eloquent-mutators-casts:sections.0.Mental model — nắm đúng bản chất | eloquent-mutators-casts:case.0.interview
+9 events anh dau state ownership handoff :: ai-sdk:goal.1 | artisan-console:goal.1 | cache:goal.1 | console-tests:goal.1
+
+N=8 repeated grams across >=3 pages: 5
+90 application code co the xuyen boundary o au :: action-pattern:interviewQ.5 | adapter-pattern:interviewQ.5 | ai-sdk:interviewQ.5 | animation-grammar:interviewQ.5
+90 khi nao direct framework use tot hon abstraction :: action-pattern:interviewQ.7 | adapter-pattern:interviewQ.7 | ai-sdk:interviewQ.7 | animation-grammar:interviewQ.7
+21 collaborator framework infrastructure observable outcome state response decision :: action-pattern:advanced.runtimeTrace | adapter-pattern:advanced.runtimeTrace | animation-grammar:advanced.runtimeTrace | architecture-evolution:advanced.runtimeTrace
+8 pattern runtime map entry point transport caller boundary :: adapter-pattern:sections.1.Mechanism — framework thực sự làm gì | adapter-pattern:advanced.runtimeTrace | factory-pattern:sections.1.Mechanism — framework thực sự làm gì | factory-pattern:advanced.runtimeTrace
+3 getting started iem debug kho nhat o au :: database-getting-started:cpQ.1 | eloquent-getting-started:cpQ.1 | testing-getting-started:cpQ.1
+
+N=10 repeated grams across >=3 pages: 0
+
+N=12 repeated grams across >=3 pages: 0

@@ -1,0 +1,21 @@
+Near-duplicate threshold >=0.48: 5582
+0.71 requests/Debug production — evidence nào cần lấy trước? <-> validation/Debug production — evidence nào cần lấy trước?
+0.71 package-development/Debug production — evidence nào cần lấy trước? <-> url-generation/Debug production — evidence nào cần lấy trước?
+0.69 context/Debug production — evidence nào cần lấy trước? <-> service-providers/Debug production — evidence nào cần lấy trước?
+0.69 context/Trade-offs — convenience không miễn phí <-> service-providers/Trade-offs — convenience không miễn phí
+0.68 query-builder/Debug production — evidence nào cần lấy trước? <-> redis/Debug production — evidence nào cần lấy trước?
+0.67 authorization/Debug production — evidence nào cần lấy trước? <-> url-generation/Debug production — evidence nào cần lấy trước?
+0.67 context/Debug production — evidence nào cần lấy trước? <-> localization/Debug production — evidence nào cần lấy trước?
+0.67 context/Debug production — evidence nào cần lấy trước? <-> requests/Debug production — evidence nào cần lấy trước?
+0.67 context/Trade-offs — convenience không miễn phí <-> search/Trade-offs — convenience không miễn phí
+0.67 database-testing/Debug production — evidence nào cần lấy trước? <-> seeding/Debug production — evidence nào cần lấy trước?
+0.67 localization/Debug production — evidence nào cần lấy trước? <-> package-development/Debug production — evidence nào cần lấy trước?
+0.67 localization/Debug production — evidence nào cần lấy trước? <-> url-generation/Debug production — evidence nào cần lấy trước?
+0.67 requests/Debug production — evidence nào cần lấy trước? <-> url-generation/Debug production — evidence nào cần lấy trước?
+0.66 database-testing/Trade-offs — convenience không miễn phí <-> seeding/Trade-offs — convenience không miễn phí
+0.66 requests/Trade-offs — convenience không miễn phí <-> validation/Trade-offs — convenience không miễn phí
+0.66 artisan-console/Debug production — evidence nào cần lấy trước? <-> console-tests/Debug production — evidence nào cần lấy trước?
+0.66 authorization/Debug production — evidence nào cần lấy trước? <-> boost/Debug production — evidence nào cần lấy trước?
+0.66 http-client/Debug production — evidence nào cần lấy trước? <-> notifications/Debug production — evidence nào cần lấy trước?
+0.66 mail/Trade-offs — convenience không miễn phí <-> notifications/Trade-offs — convenience không miễn phí
+0.66 mongodb/Debug production — evidence nào cần lấy trước? <-> query-builder/Debug production — evidence nào cần lấy trước?

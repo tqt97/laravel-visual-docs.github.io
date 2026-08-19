@@ -1,0 +1,107 @@
+<!doctype html><html lang="vi" data-theme="dark"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="description" content="Laravel Visual Docs — Laravel 13 official-doc aligned visual learning system."/><title>Laravel Visual Docs</title>
+  <link rel="stylesheet" href="assets/css/tokens.css" />
+  <link rel="stylesheet" href="assets/css/layout.css" />
+  <link rel="stylesheet" href="assets/css/navigation.css" />
+  <link rel="stylesheet" href="assets/css/article.css" />
+  <link rel="stylesheet" href="assets/css/visual.css" />
+  <link rel="stylesheet" href="assets/css/glossary-search.css" />
+  <link rel="stylesheet" href="assets/css/responsive.css" />
+</head><body><a class="skip-link" href="#content">Bỏ qua điều hướng</a><div class="app-shell"><header class="topbar"><button id="menuBtn" class="icon-btn mobile-only" aria-label="Mở menu">☰</button><a class="brand" href="#/overview"><span class="brand-mark">LV</span><span><strong>Laravel Visual Docs</strong><small>Laravel 13 · visual source map</small></span></a><div class="top-actions"><button id="searchBtn" class="search-trigger" aria-label="Tìm kiếm"><span>⌕</span><span class="search-label">Tìm concept / API</span><kbd>/</kbd></button><button id="themeBtn" class="icon-btn" aria-label="Đổi giao diện">◐</button></div></header><aside id="sidebar" class="sidebar"><nav id="nav"></nav><div class="sidebar-note"><span class="eyebrow">Learning contract</span><p>Official docs → mental model → flow → code → internals → trade-off.</p></div></aside><main id="content" class="content" tabindex="-1"></main><aside id="toc" class="toc"></aside></div><dialog id="searchDialog" class="search-dialog"><form method="dialog" class="search-box" onsubmit="return false"><div class="search-input-row"><span>⌕</span><input id="searchInput" autocomplete="off" placeholder="Tìm: binding, route model binding, cursor pagination..."/><button id="closeSearch" class="icon-btn" type="button">✕</button></div><div id="searchResults" class="search-results"></div></form></dialog><script src="content/manifest.js"></script><script src="content/glossary.js"></script>
+  <script src="content/pages/action-pattern.js"></script>
+  <script src="content/pages/adapter-pattern.js"></script>
+  <script src="content/pages/ai-sdk.js"></script>
+  <script src="content/pages/animation-grammar.js"></script>
+  <script src="content/pages/architecture-evolution.js"></script>
+  <script src="content/pages/artisan-console.js"></script>
+  <script src="content/pages/asset-bundling.js"></script>
+  <script src="content/pages/authentication.js"></script>
+  <script src="content/pages/authorization.js"></script>
+  <script src="content/pages/blade-templates.js"></script>
+  <script src="content/pages/boost.js"></script>
+  <script src="content/pages/broadcasting.js"></script>
+  <script src="content/pages/browser-tests.js"></script>
+  <script src="content/pages/cache.js"></script>
+  <script src="content/pages/clean-architecture.js"></script>
+  <script src="content/pages/collections.js"></script>
+  <script src="content/pages/concurrency.js"></script>
+  <script src="content/pages/console-tests.js"></script>
+  <script src="content/pages/context.js"></script>
+  <script src="content/pages/contracts.js"></script>
+  <script src="content/pages/controller-boundary.js"></script>
+  <script src="content/pages/controllers.js"></script>
+  <script src="content/pages/cqrs.js"></script>
+  <script src="content/pages/csrf-protection.js"></script>
+  <script src="content/pages/curriculum-map.js"></script>
+  <script src="content/pages/database-getting-started.js"></script>
+  <script src="content/pages/database-testing.js"></script>
+  <script src="content/pages/decision-guide.js"></script>
+  <script src="content/pages/domain-service.js"></script>
+  <script src="content/pages/dto.js"></script>
+  <script src="content/pages/eloquent-api-resources.js"></script>
+  <script src="content/pages/eloquent-collections.js"></script>
+  <script src="content/pages/eloquent-factories.js"></script>
+  <script src="content/pages/eloquent-getting-started.js"></script>
+  <script src="content/pages/eloquent-mutators-casts.js"></script>
+  <script src="content/pages/eloquent-relationships.js"></script>
+  <script src="content/pages/eloquent-serialization.js"></script>
+  <script src="content/pages/email-verification.js"></script>
+  <script src="content/pages/encryption.js"></script>
+  <script src="content/pages/error-handling.js"></script>
+  <script src="content/pages/events.js"></script>
+  <script src="content/pages/facades.js"></script>
+  <script src="content/pages/factory-pattern.js"></script>
+  <script src="content/pages/file-storage.js"></script>
+  <script src="content/pages/framework-patterns.js"></script>
+  <script src="content/pages/hashing.js"></script>
+  <script src="content/pages/helpers.js"></script>
+  <script src="content/pages/hexagonal.js"></script>
+  <script src="content/pages/http-client.js"></script>
+  <script src="content/pages/http-tests.js"></script>
+  <script src="content/pages/image-manipulation.js"></script>
+  <script src="content/pages/learning-model.js"></script>
+  <script src="content/pages/localization.js"></script>
+  <script src="content/pages/logging.js"></script>
+  <script src="content/pages/mail.js"></script>
+  <script src="content/pages/mcp.js"></script>
+  <script src="content/pages/middleware.js"></script>
+  <script src="content/pages/migrations.js"></script>
+  <script src="content/pages/mocking.js"></script>
+  <script src="content/pages/mongodb.js"></script>
+  <script src="content/pages/notifications.js"></script>
+  <script src="content/pages/overview.js"></script>
+  <script src="content/pages/package-development.js"></script>
+  <script src="content/pages/pagination.js"></script>
+  <script src="content/pages/password-reset.js"></script>
+  <script src="content/pages/processes.js"></script>
+  <script src="content/pages/query-builder.js"></script>
+  <script src="content/pages/queues.js"></script>
+  <script src="content/pages/rate-limiting.js"></script>
+  <script src="content/pages/redis.js"></script>
+  <script src="content/pages/repository-pattern.js"></script>
+  <script src="content/pages/request-lifecycle.js"></script>
+  <script src="content/pages/requests.js"></script>
+  <script src="content/pages/responses.js"></script>
+  <script src="content/pages/routing.js"></script>
+  <script src="content/pages/search.js"></script>
+  <script src="content/pages/seeding.js"></script>
+  <script src="content/pages/service-container.js"></script>
+  <script src="content/pages/service-layer.js"></script>
+  <script src="content/pages/service-providers.js"></script>
+  <script src="content/pages/session.js"></script>
+  <script src="content/pages/strategy-pattern.js"></script>
+  <script src="content/pages/strings.js"></script>
+  <script src="content/pages/task-scheduling.js"></script>
+  <script src="content/pages/testing-getting-started.js"></script>
+  <script src="content/pages/url-generation.js"></script>
+  <script src="content/pages/validation.js"></script>
+  <script src="content/pages/value-object.js"></script>
+  <script src="content/pages/views.js"></script>
+  <script src="content/pages/visual-language.js"></script>
+  <script src="assets/js/utils.js"></script>
+  <script src="assets/js/navigation.js"></script>
+  <script src="assets/js/flow.js"></script>
+  <script src="assets/js/glossary.js"></script>
+  <script src="assets/js/search.js"></script>
+  <script src="assets/js/render.js"></script>
+  <script src="assets/js/app.js"></script>
+</body></html>

@@ -1,0 +1,21 @@
+Near-duplicate threshold >=0.48: 45
+0.55 authentication/Bản chất framework — Laravel đang sở hữu responsibility nào? <-> notifications/Bản chất framework — Laravel đang sở hữu responsibility nào?
+0.55 authentication/Bản chất framework — Laravel đang sở hữu responsibility nào? <-> validation/Bản chất framework — Laravel đang sở hữu responsibility nào?
+0.55 authentication/Dùng đúng — API, configuration và ownership <-> csrf-protection/Dùng đúng — API, configuration và ownership
+0.54 context/Dùng đúng — API, configuration và ownership <-> logging/Dùng đúng — API, configuration và ownership
+0.54 eloquent-collections/Bản chất framework — Laravel đang sở hữu responsibility nào? <-> query-builder/Bản chất framework — Laravel đang sở hữu responsibility nào?
+0.54 ai-sdk/Bản chất framework — Laravel đang sở hữu responsibility nào? <-> http-client/Bản chất framework — Laravel đang sở hữu responsibility nào?
+0.54 request-lifecycle/Bản chất framework — Laravel đang sở hữu responsibility nào? <-> service-providers/Bản chất framework — Laravel đang sở hữu responsibility nào?
+0.53 authentication/Bản chất framework — Laravel đang sở hữu responsibility nào? <-> csrf-protection/Bản chất framework — Laravel đang sở hữu responsibility nào?
+0.53 routing/Bản chất framework — Laravel đang sở hữu responsibility nào? <-> url-generation/Bản chất framework — Laravel đang sở hữu responsibility nào?
+0.53 collections/Dùng đúng — API, configuration và ownership <-> eloquent-collections/Dùng đúng — API, configuration và ownership
+0.53 routing/Dùng đúng — API, configuration và ownership <-> url-generation/Dùng đúng — API, configuration và ownership
+0.53 collections/Bản chất framework — Laravel đang sở hữu responsibility nào? <-> eloquent-collections/Bản chất framework — Laravel đang sở hữu responsibility nào?
+0.53 collections/Bản chất framework — Laravel đang sở hữu responsibility nào? <-> query-builder/Bản chất framework — Laravel đang sở hữu responsibility nào?
+0.52 broadcasting/Bản chất framework — Laravel đang sở hữu responsibility nào? <-> notifications/Bản chất framework — Laravel đang sở hữu responsibility nào?
+0.52 cache/Bản chất framework — Laravel đang sở hữu responsibility nào? <-> search/Bản chất framework — Laravel đang sở hữu responsibility nào?
+0.51 migrations/Bản chất framework — Laravel đang sở hữu responsibility nào? <-> query-builder/Bản chất framework — Laravel đang sở hữu responsibility nào?
+0.51 logging/Bản chất framework — Laravel đang sở hữu responsibility nào? <-> mail/Bản chất framework — Laravel đang sở hữu responsibility nào?
+0.51 request-lifecycle/Bản chất framework — Laravel đang sở hữu responsibility nào? <-> url-generation/Bản chất framework — Laravel đang sở hữu responsibility nào?
+0.50 asset-bundling/Bản chất framework — Laravel đang sở hữu responsibility nào? <-> authentication/Bản chất framework — Laravel đang sở hữu responsibility nào?
+0.50 asset-bundling/Bản chất framework — Laravel đang sở hữu responsibility nào? <-> notifications/Bản chất framework — Laravel đang sở hữu responsibility nào?

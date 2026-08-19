@@ -1,0 +1,15 @@
+const fs=require('fs');let e=[];
+const render=fs.readFileSync('assets/js/render.js','utf8');
+const nav=fs.readFileSync('assets/js/navigation.js','utf8');
+const article=fs.readFileSync('assets/css/article.css','utf8');
+const navigation=fs.readFileSync('assets/css/navigation.css','utf8');
+if(!render.includes('Lộ trình học theo Laravel 13')) e.push('friendly official outline title missing');
+if(!render.includes('Official ↗')||!render.includes('Docs ↗')) e.push('official links missing from outline/topic cards');
+if(!render.includes('prevNextBlock')||!render.includes('Bài tiếp theo')) e.push('previous/next lesson navigation missing');
+if(!render.includes('masteryBlock')||!render.includes('Bản chất cần nắm')) e.push('mastery section missing');
+if(!nav.includes('nav-group-toggle')||!nav.includes('aria-expanded="false"')) e.push('sidebar groups are not collapsible/default-closed');
+if(!nav.includes('IntersectionObserver')) e.push('realtime TOC missing');
+if(!navigation.includes('border-bottom:1px solid color-mix')) e.push('sidebar separators missing');
+if(!article.includes('html[data-theme="light"] .code-sample pre')) e.push('explicit light-mode code fix missing');
+if(!/code-sample pre[^}]*background:var\(--code\)[^}]*color:#e6edf3/.test(article.replace(/\n/g,' '))) e.push('code block contrast contract missing');
+if(e.length){console.error(e.join('\n'));process.exit(1)}console.log('PASS: navigation + mastery + official links + light-mode code contrast contracts.');

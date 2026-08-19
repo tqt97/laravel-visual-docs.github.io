@@ -1,0 +1,370 @@
+===== ROUND 1 =====
+PASS: 90 pages; 69 official Laravel 13 pages; 83 code samples; 207 visuals; 178 glossary terms.
+PASS: 69 official pages meet deep-content, per-topic source, 3-visual, code, and within-page repetition gates.
+PASS: navigation + mastery + official links + light-mode code contrast contracts.
+PASS: 781 topic/code blocks; 0 exact duplicates; 0 near-duplicate wording pairs >=0.70.
+Near-duplicate threshold >=0.48: 7530
+0.85 artisan-console/Runtime trace — theo dữ liệu thay vì theo tên class <-> console-tests/Runtime trace — theo dữ liệu thay vì theo tên class
+0.83 contracts/Runtime trace — theo dữ liệu thay vì theo tên class <-> service-container/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> console-tests/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> mocking/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> testing-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 console-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> mocking/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 console-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> testing-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 database-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class <-> redis/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 eloquent-api-resources/Runtime trace — theo dữ liệu thay vì theo tên class <-> eloquent-serialization/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 mocking/Runtime trace — theo dữ liệu thay vì theo tên class <-> testing-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> http-tests/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 console-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> http-tests/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 http-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> mocking/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 http-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> testing-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 middleware/Runtime trace — theo dữ liệu thay vì theo tên class <-> routing/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 middleware/Runtime trace — theo dữ liệu thay vì theo tên class <-> session/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 search/Runtime trace — theo dữ liệu thay vì theo tên class <-> seeding/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> database-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 database-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class <-> mongodb/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 eloquent-factories/Runtime trace — theo dữ liệu thay vì theo tên class <-> seeding/Runtime trace — theo dữ liệu thay vì theo tên class
+PASS 1: 69/69 official pages have summary, 8 deep sections and 1:1 official topic walkthrough.
+PASS 2: Every official page has mechanism, correct-usage, pitfall, interview and memory-anchor depth fields.
+PASS 3: Topic explanations are substantial and old cross-domain boilerplate / AI leakage is absent.
+PASS 4: Every official page and topic has Laravel 13 source links.
+PASS 5: Every official page has code plus >=3 visual models with >=4 nodes.
+PASS 6: 178 glossary terms support hover/focus/tap explanations.
+PASS 7: No exact duplicate deep-section bodies across official pages.
+PASS 8: Every official page has interview drills, self-checks and memory anchors.
+PASS 9: Collapsible sidebar, realtime TOC, mastery cards and previous/next lesson navigation are wired.
+PASS 10: Light-mode code contrast and page-module loading contracts pass.
+ALL 10 REVIEW PASSES: PASS
+===== ROUND 2 =====
+PASS: 90 pages; 69 official Laravel 13 pages; 83 code samples; 207 visuals; 178 glossary terms.
+PASS: 69 official pages meet deep-content, per-topic source, 3-visual, code, and within-page repetition gates.
+PASS: navigation + mastery + official links + light-mode code contrast contracts.
+PASS: 781 topic/code blocks; 0 exact duplicates; 0 near-duplicate wording pairs >=0.70.
+Near-duplicate threshold >=0.48: 7530
+0.85 artisan-console/Runtime trace — theo dữ liệu thay vì theo tên class <-> console-tests/Runtime trace — theo dữ liệu thay vì theo tên class
+0.83 contracts/Runtime trace — theo dữ liệu thay vì theo tên class <-> service-container/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> console-tests/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> mocking/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> testing-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 console-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> mocking/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 console-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> testing-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 database-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class <-> redis/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 eloquent-api-resources/Runtime trace — theo dữ liệu thay vì theo tên class <-> eloquent-serialization/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 mocking/Runtime trace — theo dữ liệu thay vì theo tên class <-> testing-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> http-tests/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 console-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> http-tests/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 http-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> mocking/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 http-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> testing-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 middleware/Runtime trace — theo dữ liệu thay vì theo tên class <-> routing/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 middleware/Runtime trace — theo dữ liệu thay vì theo tên class <-> session/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 search/Runtime trace — theo dữ liệu thay vì theo tên class <-> seeding/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> database-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 database-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class <-> mongodb/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 eloquent-factories/Runtime trace — theo dữ liệu thay vì theo tên class <-> seeding/Runtime trace — theo dữ liệu thay vì theo tên class
+PASS 1: 69/69 official pages have summary, 8 deep sections and 1:1 official topic walkthrough.
+PASS 2: Every official page has mechanism, correct-usage, pitfall, interview and memory-anchor depth fields.
+PASS 3: Topic explanations are substantial and old cross-domain boilerplate / AI leakage is absent.
+PASS 4: Every official page and topic has Laravel 13 source links.
+PASS 5: Every official page has code plus >=3 visual models with >=4 nodes.
+PASS 6: 178 glossary terms support hover/focus/tap explanations.
+PASS 7: No exact duplicate deep-section bodies across official pages.
+PASS 8: Every official page has interview drills, self-checks and memory anchors.
+PASS 9: Collapsible sidebar, realtime TOC, mastery cards and previous/next lesson navigation are wired.
+PASS 10: Light-mode code contrast and page-module loading contracts pass.
+ALL 10 REVIEW PASSES: PASS
+===== ROUND 3 =====
+PASS: 90 pages; 69 official Laravel 13 pages; 83 code samples; 207 visuals; 178 glossary terms.
+PASS: 69 official pages meet deep-content, per-topic source, 3-visual, code, and within-page repetition gates.
+PASS: navigation + mastery + official links + light-mode code contrast contracts.
+PASS: 781 topic/code blocks; 0 exact duplicates; 0 near-duplicate wording pairs >=0.70.
+Near-duplicate threshold >=0.48: 7530
+0.85 artisan-console/Runtime trace — theo dữ liệu thay vì theo tên class <-> console-tests/Runtime trace — theo dữ liệu thay vì theo tên class
+0.83 contracts/Runtime trace — theo dữ liệu thay vì theo tên class <-> service-container/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> console-tests/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> mocking/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> testing-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 console-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> mocking/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 console-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> testing-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 database-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class <-> redis/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 eloquent-api-resources/Runtime trace — theo dữ liệu thay vì theo tên class <-> eloquent-serialization/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 mocking/Runtime trace — theo dữ liệu thay vì theo tên class <-> testing-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> http-tests/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 console-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> http-tests/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 http-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> mocking/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 http-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> testing-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 middleware/Runtime trace — theo dữ liệu thay vì theo tên class <-> routing/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 middleware/Runtime trace — theo dữ liệu thay vì theo tên class <-> session/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 search/Runtime trace — theo dữ liệu thay vì theo tên class <-> seeding/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> database-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 database-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class <-> mongodb/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 eloquent-factories/Runtime trace — theo dữ liệu thay vì theo tên class <-> seeding/Runtime trace — theo dữ liệu thay vì theo tên class
+PASS 1: 69/69 official pages have summary, 8 deep sections and 1:1 official topic walkthrough.
+PASS 2: Every official page has mechanism, correct-usage, pitfall, interview and memory-anchor depth fields.
+PASS 3: Topic explanations are substantial and old cross-domain boilerplate / AI leakage is absent.
+PASS 4: Every official page and topic has Laravel 13 source links.
+PASS 5: Every official page has code plus >=3 visual models with >=4 nodes.
+PASS 6: 178 glossary terms support hover/focus/tap explanations.
+PASS 7: No exact duplicate deep-section bodies across official pages.
+PASS 8: Every official page has interview drills, self-checks and memory anchors.
+PASS 9: Collapsible sidebar, realtime TOC, mastery cards and previous/next lesson navigation are wired.
+PASS 10: Light-mode code contrast and page-module loading contracts pass.
+ALL 10 REVIEW PASSES: PASS
+===== ROUND 4 =====
+PASS: 90 pages; 69 official Laravel 13 pages; 83 code samples; 207 visuals; 178 glossary terms.
+PASS: 69 official pages meet deep-content, per-topic source, 3-visual, code, and within-page repetition gates.
+PASS: navigation + mastery + official links + light-mode code contrast contracts.
+PASS: 781 topic/code blocks; 0 exact duplicates; 0 near-duplicate wording pairs >=0.70.
+Near-duplicate threshold >=0.48: 7530
+0.85 artisan-console/Runtime trace — theo dữ liệu thay vì theo tên class <-> console-tests/Runtime trace — theo dữ liệu thay vì theo tên class
+0.83 contracts/Runtime trace — theo dữ liệu thay vì theo tên class <-> service-container/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> console-tests/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> mocking/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> testing-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 console-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> mocking/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 console-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> testing-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 database-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class <-> redis/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 eloquent-api-resources/Runtime trace — theo dữ liệu thay vì theo tên class <-> eloquent-serialization/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 mocking/Runtime trace — theo dữ liệu thay vì theo tên class <-> testing-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> http-tests/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 console-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> http-tests/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 http-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> mocking/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 http-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> testing-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 middleware/Runtime trace — theo dữ liệu thay vì theo tên class <-> routing/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 middleware/Runtime trace — theo dữ liệu thay vì theo tên class <-> session/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 search/Runtime trace — theo dữ liệu thay vì theo tên class <-> seeding/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> database-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 database-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class <-> mongodb/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 eloquent-factories/Runtime trace — theo dữ liệu thay vì theo tên class <-> seeding/Runtime trace — theo dữ liệu thay vì theo tên class
+PASS 1: 69/69 official pages have summary, 8 deep sections and 1:1 official topic walkthrough.
+PASS 2: Every official page has mechanism, correct-usage, pitfall, interview and memory-anchor depth fields.
+PASS 3: Topic explanations are substantial and old cross-domain boilerplate / AI leakage is absent.
+PASS 4: Every official page and topic has Laravel 13 source links.
+PASS 5: Every official page has code plus >=3 visual models with >=4 nodes.
+PASS 6: 178 glossary terms support hover/focus/tap explanations.
+PASS 7: No exact duplicate deep-section bodies across official pages.
+PASS 8: Every official page has interview drills, self-checks and memory anchors.
+PASS 9: Collapsible sidebar, realtime TOC, mastery cards and previous/next lesson navigation are wired.
+PASS 10: Light-mode code contrast and page-module loading contracts pass.
+ALL 10 REVIEW PASSES: PASS
+===== ROUND 5 =====
+PASS: 90 pages; 69 official Laravel 13 pages; 83 code samples; 207 visuals; 178 glossary terms.
+PASS: 69 official pages meet deep-content, per-topic source, 3-visual, code, and within-page repetition gates.
+PASS: navigation + mastery + official links + light-mode code contrast contracts.
+PASS: 781 topic/code blocks; 0 exact duplicates; 0 near-duplicate wording pairs >=0.70.
+Near-duplicate threshold >=0.48: 7530
+0.85 artisan-console/Runtime trace — theo dữ liệu thay vì theo tên class <-> console-tests/Runtime trace — theo dữ liệu thay vì theo tên class
+0.83 contracts/Runtime trace — theo dữ liệu thay vì theo tên class <-> service-container/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> console-tests/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> mocking/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> testing-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 console-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> mocking/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 console-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> testing-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 database-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class <-> redis/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 eloquent-api-resources/Runtime trace — theo dữ liệu thay vì theo tên class <-> eloquent-serialization/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 mocking/Runtime trace — theo dữ liệu thay vì theo tên class <-> testing-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> http-tests/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 console-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> http-tests/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 http-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> mocking/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 http-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> testing-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 middleware/Runtime trace — theo dữ liệu thay vì theo tên class <-> routing/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 middleware/Runtime trace — theo dữ liệu thay vì theo tên class <-> session/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 search/Runtime trace — theo dữ liệu thay vì theo tên class <-> seeding/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> database-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 database-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class <-> mongodb/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 eloquent-factories/Runtime trace — theo dữ liệu thay vì theo tên class <-> seeding/Runtime trace — theo dữ liệu thay vì theo tên class
+PASS 1: 69/69 official pages have summary, 8 deep sections and 1:1 official topic walkthrough.
+PASS 2: Every official page has mechanism, correct-usage, pitfall, interview and memory-anchor depth fields.
+PASS 3: Topic explanations are substantial and old cross-domain boilerplate / AI leakage is absent.
+PASS 4: Every official page and topic has Laravel 13 source links.
+PASS 5: Every official page has code plus >=3 visual models with >=4 nodes.
+PASS 6: 178 glossary terms support hover/focus/tap explanations.
+PASS 7: No exact duplicate deep-section bodies across official pages.
+PASS 8: Every official page has interview drills, self-checks and memory anchors.
+PASS 9: Collapsible sidebar, realtime TOC, mastery cards and previous/next lesson navigation are wired.
+PASS 10: Light-mode code contrast and page-module loading contracts pass.
+ALL 10 REVIEW PASSES: PASS
+===== ROUND 6 =====
+PASS: 90 pages; 69 official Laravel 13 pages; 83 code samples; 207 visuals; 178 glossary terms.
+PASS: 69 official pages meet deep-content, per-topic source, 3-visual, code, and within-page repetition gates.
+PASS: navigation + mastery + official links + light-mode code contrast contracts.
+PASS: 781 topic/code blocks; 0 exact duplicates; 0 near-duplicate wording pairs >=0.70.
+Near-duplicate threshold >=0.48: 7530
+0.85 artisan-console/Runtime trace — theo dữ liệu thay vì theo tên class <-> console-tests/Runtime trace — theo dữ liệu thay vì theo tên class
+0.83 contracts/Runtime trace — theo dữ liệu thay vì theo tên class <-> service-container/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> console-tests/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> mocking/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> testing-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 console-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> mocking/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 console-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> testing-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 database-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class <-> redis/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 eloquent-api-resources/Runtime trace — theo dữ liệu thay vì theo tên class <-> eloquent-serialization/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 mocking/Runtime trace — theo dữ liệu thay vì theo tên class <-> testing-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> http-tests/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 console-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> http-tests/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 http-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> mocking/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 http-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> testing-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 middleware/Runtime trace — theo dữ liệu thay vì theo tên class <-> routing/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 middleware/Runtime trace — theo dữ liệu thay vì theo tên class <-> session/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 search/Runtime trace — theo dữ liệu thay vì theo tên class <-> seeding/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> database-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 database-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class <-> mongodb/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 eloquent-factories/Runtime trace — theo dữ liệu thay vì theo tên class <-> seeding/Runtime trace — theo dữ liệu thay vì theo tên class
+PASS 1: 69/69 official pages have summary, 8 deep sections and 1:1 official topic walkthrough.
+PASS 2: Every official page has mechanism, correct-usage, pitfall, interview and memory-anchor depth fields.
+PASS 3: Topic explanations are substantial and old cross-domain boilerplate / AI leakage is absent.
+PASS 4: Every official page and topic has Laravel 13 source links.
+PASS 5: Every official page has code plus >=3 visual models with >=4 nodes.
+PASS 6: 178 glossary terms support hover/focus/tap explanations.
+PASS 7: No exact duplicate deep-section bodies across official pages.
+PASS 8: Every official page has interview drills, self-checks and memory anchors.
+PASS 9: Collapsible sidebar, realtime TOC, mastery cards and previous/next lesson navigation are wired.
+PASS 10: Light-mode code contrast and page-module loading contracts pass.
+ALL 10 REVIEW PASSES: PASS
+===== ROUND 7 =====
+PASS: 90 pages; 69 official Laravel 13 pages; 83 code samples; 207 visuals; 178 glossary terms.
+PASS: 69 official pages meet deep-content, per-topic source, 3-visual, code, and within-page repetition gates.
+PASS: navigation + mastery + official links + light-mode code contrast contracts.
+PASS: 781 topic/code blocks; 0 exact duplicates; 0 near-duplicate wording pairs >=0.70.
+Near-duplicate threshold >=0.48: 7530
+0.85 artisan-console/Runtime trace — theo dữ liệu thay vì theo tên class <-> console-tests/Runtime trace — theo dữ liệu thay vì theo tên class
+0.83 contracts/Runtime trace — theo dữ liệu thay vì theo tên class <-> service-container/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> console-tests/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> mocking/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> testing-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 console-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> mocking/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 console-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> testing-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 database-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class <-> redis/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 eloquent-api-resources/Runtime trace — theo dữ liệu thay vì theo tên class <-> eloquent-serialization/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 mocking/Runtime trace — theo dữ liệu thay vì theo tên class <-> testing-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> http-tests/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 console-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> http-tests/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 http-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> mocking/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 http-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> testing-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 middleware/Runtime trace — theo dữ liệu thay vì theo tên class <-> routing/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 middleware/Runtime trace — theo dữ liệu thay vì theo tên class <-> session/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 search/Runtime trace — theo dữ liệu thay vì theo tên class <-> seeding/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> database-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 database-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class <-> mongodb/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 eloquent-factories/Runtime trace — theo dữ liệu thay vì theo tên class <-> seeding/Runtime trace — theo dữ liệu thay vì theo tên class
+PASS 1: 69/69 official pages have summary, 8 deep sections and 1:1 official topic walkthrough.
+PASS 2: Every official page has mechanism, correct-usage, pitfall, interview and memory-anchor depth fields.
+PASS 3: Topic explanations are substantial and old cross-domain boilerplate / AI leakage is absent.
+PASS 4: Every official page and topic has Laravel 13 source links.
+PASS 5: Every official page has code plus >=3 visual models with >=4 nodes.
+PASS 6: 178 glossary terms support hover/focus/tap explanations.
+PASS 7: No exact duplicate deep-section bodies across official pages.
+PASS 8: Every official page has interview drills, self-checks and memory anchors.
+PASS 9: Collapsible sidebar, realtime TOC, mastery cards and previous/next lesson navigation are wired.
+PASS 10: Light-mode code contrast and page-module loading contracts pass.
+ALL 10 REVIEW PASSES: PASS
+===== ROUND 8 =====
+PASS: 90 pages; 69 official Laravel 13 pages; 83 code samples; 207 visuals; 178 glossary terms.
+PASS: 69 official pages meet deep-content, per-topic source, 3-visual, code, and within-page repetition gates.
+PASS: navigation + mastery + official links + light-mode code contrast contracts.
+PASS: 781 topic/code blocks; 0 exact duplicates; 0 near-duplicate wording pairs >=0.70.
+Near-duplicate threshold >=0.48: 7530
+0.85 artisan-console/Runtime trace — theo dữ liệu thay vì theo tên class <-> console-tests/Runtime trace — theo dữ liệu thay vì theo tên class
+0.83 contracts/Runtime trace — theo dữ liệu thay vì theo tên class <-> service-container/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> console-tests/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> mocking/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> testing-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 console-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> mocking/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 console-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> testing-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 database-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class <-> redis/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 eloquent-api-resources/Runtime trace — theo dữ liệu thay vì theo tên class <-> eloquent-serialization/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 mocking/Runtime trace — theo dữ liệu thay vì theo tên class <-> testing-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> http-tests/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 console-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> http-tests/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 http-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> mocking/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 http-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> testing-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 middleware/Runtime trace — theo dữ liệu thay vì theo tên class <-> routing/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 middleware/Runtime trace — theo dữ liệu thay vì theo tên class <-> session/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 search/Runtime trace — theo dữ liệu thay vì theo tên class <-> seeding/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> database-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 database-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class <-> mongodb/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 eloquent-factories/Runtime trace — theo dữ liệu thay vì theo tên class <-> seeding/Runtime trace — theo dữ liệu thay vì theo tên class
+PASS 1: 69/69 official pages have summary, 8 deep sections and 1:1 official topic walkthrough.
+PASS 2: Every official page has mechanism, correct-usage, pitfall, interview and memory-anchor depth fields.
+PASS 3: Topic explanations are substantial and old cross-domain boilerplate / AI leakage is absent.
+PASS 4: Every official page and topic has Laravel 13 source links.
+PASS 5: Every official page has code plus >=3 visual models with >=4 nodes.
+PASS 6: 178 glossary terms support hover/focus/tap explanations.
+PASS 7: No exact duplicate deep-section bodies across official pages.
+PASS 8: Every official page has interview drills, self-checks and memory anchors.
+PASS 9: Collapsible sidebar, realtime TOC, mastery cards and previous/next lesson navigation are wired.
+PASS 10: Light-mode code contrast and page-module loading contracts pass.
+ALL 10 REVIEW PASSES: PASS
+===== ROUND 9 =====
+PASS: 90 pages; 69 official Laravel 13 pages; 83 code samples; 207 visuals; 178 glossary terms.
+PASS: 69 official pages meet deep-content, per-topic source, 3-visual, code, and within-page repetition gates.
+PASS: navigation + mastery + official links + light-mode code contrast contracts.
+PASS: 781 topic/code blocks; 0 exact duplicates; 0 near-duplicate wording pairs >=0.70.
+Near-duplicate threshold >=0.48: 7530
+0.85 artisan-console/Runtime trace — theo dữ liệu thay vì theo tên class <-> console-tests/Runtime trace — theo dữ liệu thay vì theo tên class
+0.83 contracts/Runtime trace — theo dữ liệu thay vì theo tên class <-> service-container/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> console-tests/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> mocking/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> testing-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 console-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> mocking/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 console-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> testing-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 database-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class <-> redis/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 eloquent-api-resources/Runtime trace — theo dữ liệu thay vì theo tên class <-> eloquent-serialization/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 mocking/Runtime trace — theo dữ liệu thay vì theo tên class <-> testing-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> http-tests/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 console-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> http-tests/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 http-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> mocking/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 http-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> testing-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 middleware/Runtime trace — theo dữ liệu thay vì theo tên class <-> routing/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 middleware/Runtime trace — theo dữ liệu thay vì theo tên class <-> session/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 search/Runtime trace — theo dữ liệu thay vì theo tên class <-> seeding/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> database-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 database-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class <-> mongodb/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 eloquent-factories/Runtime trace — theo dữ liệu thay vì theo tên class <-> seeding/Runtime trace — theo dữ liệu thay vì theo tên class
+PASS 1: 69/69 official pages have summary, 8 deep sections and 1:1 official topic walkthrough.
+PASS 2: Every official page has mechanism, correct-usage, pitfall, interview and memory-anchor depth fields.
+PASS 3: Topic explanations are substantial and old cross-domain boilerplate / AI leakage is absent.
+PASS 4: Every official page and topic has Laravel 13 source links.
+PASS 5: Every official page has code plus >=3 visual models with >=4 nodes.
+PASS 6: 178 glossary terms support hover/focus/tap explanations.
+PASS 7: No exact duplicate deep-section bodies across official pages.
+PASS 8: Every official page has interview drills, self-checks and memory anchors.
+PASS 9: Collapsible sidebar, realtime TOC, mastery cards and previous/next lesson navigation are wired.
+PASS 10: Light-mode code contrast and page-module loading contracts pass.
+ALL 10 REVIEW PASSES: PASS
+===== ROUND 10 =====
+PASS: 90 pages; 69 official Laravel 13 pages; 83 code samples; 207 visuals; 178 glossary terms.
+PASS: 69 official pages meet deep-content, per-topic source, 3-visual, code, and within-page repetition gates.
+PASS: navigation + mastery + official links + light-mode code contrast contracts.
+PASS: 781 topic/code blocks; 0 exact duplicates; 0 near-duplicate wording pairs >=0.70.
+Near-duplicate threshold >=0.48: 7530
+0.85 artisan-console/Runtime trace — theo dữ liệu thay vì theo tên class <-> console-tests/Runtime trace — theo dữ liệu thay vì theo tên class
+0.83 contracts/Runtime trace — theo dữ liệu thay vì theo tên class <-> service-container/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> console-tests/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> mocking/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> testing-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 console-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> mocking/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 console-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> testing-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 database-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class <-> redis/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 eloquent-api-resources/Runtime trace — theo dữ liệu thay vì theo tên class <-> eloquent-serialization/Runtime trace — theo dữ liệu thay vì theo tên class
+0.82 mocking/Runtime trace — theo dữ liệu thay vì theo tên class <-> testing-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> http-tests/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 console-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> http-tests/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 http-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> mocking/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 http-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> testing-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 middleware/Runtime trace — theo dữ liệu thay vì theo tên class <-> routing/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 middleware/Runtime trace — theo dữ liệu thay vì theo tên class <-> session/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 search/Runtime trace — theo dữ liệu thay vì theo tên class <-> seeding/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 browser-tests/Runtime trace — theo dữ liệu thay vì theo tên class <-> database-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 database-getting-started/Runtime trace — theo dữ liệu thay vì theo tên class <-> mongodb/Runtime trace — theo dữ liệu thay vì theo tên class
+0.79 eloquent-factories/Runtime trace — theo dữ liệu thay vì theo tên class <-> seeding/Runtime trace — theo dữ liệu thay vì theo tên class
+PASS 1: 69/69 official pages have summary, 8 deep sections and 1:1 official topic walkthrough.
+PASS 2: Every official page has mechanism, correct-usage, pitfall, interview and memory-anchor depth fields.
+PASS 3: Topic explanations are substantial and old cross-domain boilerplate / AI leakage is absent.
+PASS 4: Every official page and topic has Laravel 13 source links.
+PASS 5: Every official page has code plus >=3 visual models with >=4 nodes.
+PASS 6: 178 glossary terms support hover/focus/tap explanations.
+PASS 7: No exact duplicate deep-section bodies across official pages.
+PASS 8: Every official page has interview drills, self-checks and memory anchors.
+PASS 9: Collapsible sidebar, realtime TOC, mastery cards and previous/next lesson navigation are wired.
+PASS 10: Light-mode code contrast and page-module loading contracts pass.
+ALL 10 REVIEW PASSES: PASS

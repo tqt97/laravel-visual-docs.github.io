@@ -1,0 +1,190 @@
+=== ROUND 1 ===
+V8 PASS: 69 official pages; 393 glossary terms; full-width/sticky TOC/SVG caret/CSS integrity pass; max deepDive similarity=0.38; max deep-section similarity=0.65 (broadcasting/Bản chất framework — Laravel đang sở hữu responsibility nào? <> notifications/Bản chất framework — Laravel đang sở hữu responsibility nào?).
+GATE 1 PASS: 69/69 official pages; each >=2600 words of structured learning data and >=7 deep sections.
+GATE 2 PASS: 1:1 official-outline walkthrough, per-topic Laravel 13 links, and substantial topic explanations.
+GATE 3 PASS: Learning goals, glossary focus and memory anchors are complete and glossary-linked.
+GATE 4 PASS: Every official page has 2 deep cases: incident/debug + design/review, with evidence, solution, regression thinking and trade-offs.
+GATE 5 PASS: Recall/Explain/Apply + >=10 interview questions + expert checklist on every official page.
+GATE 6 PASS: Every official page has >=3 visual models and >=1 code sample.
+GATE 7 PASS: Readability and boilerplate-leakage gate passes; no explanatory sentence >65 words.
+GATE 8 PASS: 0 exact duplicates and 0 deep-section pairs >=0.75 Jaccard; max=0.63 (cache/Bản chất framework — Laravel đang sở hữu responsibility nào?<->search/Bản chất framework — Laravel đang sở hữu responsibility nào?).
+GATE 9 PASS: 393 glossary terms with substantial unique Vietnamese definitions.
+GATE 10 PASS: Collapsed sidebar, separators, realtime TOC, deep cases, glossary focus, prev/next, light-code contrast and module integrity pass.
+
+ALL V7 QUALITY GATES PASS
+PASS: 69 official pages meet deep-content, per-topic source, 3-visual, code, and within-page repetition gates.
+PASS: 781 topic/code blocks; 0 exact duplicates; 0 near-duplicate wording pairs >=0.70.
+PASS: navigation + mastery + official links + light-mode code contrast contracts.
+PASS: 90 pages; 69 official Laravel 13 pages; 83 code samples; 207 visuals; 393 glossary terms.
+ROUND 1 PASS
+=== ROUND 2 ===
+V8 PASS: 69 official pages; 393 glossary terms; full-width/sticky TOC/SVG caret/CSS integrity pass; max deepDive similarity=0.38; max deep-section similarity=0.65 (broadcasting/Bản chất framework — Laravel đang sở hữu responsibility nào? <> notifications/Bản chất framework — Laravel đang sở hữu responsibility nào?).
+GATE 1 PASS: 69/69 official pages; each >=2600 words of structured learning data and >=7 deep sections.
+GATE 2 PASS: 1:1 official-outline walkthrough, per-topic Laravel 13 links, and substantial topic explanations.
+GATE 3 PASS: Learning goals, glossary focus and memory anchors are complete and glossary-linked.
+GATE 4 PASS: Every official page has 2 deep cases: incident/debug + design/review, with evidence, solution, regression thinking and trade-offs.
+GATE 5 PASS: Recall/Explain/Apply + >=10 interview questions + expert checklist on every official page.
+GATE 6 PASS: Every official page has >=3 visual models and >=1 code sample.
+GATE 7 PASS: Readability and boilerplate-leakage gate passes; no explanatory sentence >65 words.
+GATE 8 PASS: 0 exact duplicates and 0 deep-section pairs >=0.75 Jaccard; max=0.63 (cache/Bản chất framework — Laravel đang sở hữu responsibility nào?<->search/Bản chất framework — Laravel đang sở hữu responsibility nào?).
+GATE 9 PASS: 393 glossary terms with substantial unique Vietnamese definitions.
+GATE 10 PASS: Collapsed sidebar, separators, realtime TOC, deep cases, glossary focus, prev/next, light-code contrast and module integrity pass.
+
+ALL V7 QUALITY GATES PASS
+PASS: 69 official pages meet deep-content, per-topic source, 3-visual, code, and within-page repetition gates.
+PASS: 781 topic/code blocks; 0 exact duplicates; 0 near-duplicate wording pairs >=0.70.
+PASS: navigation + mastery + official links + light-mode code contrast contracts.
+PASS: 90 pages; 69 official Laravel 13 pages; 83 code samples; 207 visuals; 393 glossary terms.
+ROUND 2 PASS
+=== ROUND 3 ===
+V8 PASS: 69 official pages; 393 glossary terms; full-width/sticky TOC/SVG caret/CSS integrity pass; max deepDive similarity=0.38; max deep-section similarity=0.65 (broadcasting/Bản chất framework — Laravel đang sở hữu responsibility nào? <> notifications/Bản chất framework — Laravel đang sở hữu responsibility nào?).
+GATE 1 PASS: 69/69 official pages; each >=2600 words of structured learning data and >=7 deep sections.
+GATE 2 PASS: 1:1 official-outline walkthrough, per-topic Laravel 13 links, and substantial topic explanations.
+GATE 3 PASS: Learning goals, glossary focus and memory anchors are complete and glossary-linked.
+GATE 4 PASS: Every official page has 2 deep cases: incident/debug + design/review, with evidence, solution, regression thinking and trade-offs.
+GATE 5 PASS: Recall/Explain/Apply + >=10 interview questions + expert checklist on every official page.
+GATE 6 PASS: Every official page has >=3 visual models and >=1 code sample.
+GATE 7 PASS: Readability and boilerplate-leakage gate passes; no explanatory sentence >65 words.
+GATE 8 PASS: 0 exact duplicates and 0 deep-section pairs >=0.75 Jaccard; max=0.63 (cache/Bản chất framework — Laravel đang sở hữu responsibility nào?<->search/Bản chất framework — Laravel đang sở hữu responsibility nào?).
+GATE 9 PASS: 393 glossary terms with substantial unique Vietnamese definitions.
+GATE 10 PASS: Collapsed sidebar, separators, realtime TOC, deep cases, glossary focus, prev/next, light-code contrast and module integrity pass.
+
+ALL V7 QUALITY GATES PASS
+PASS: 69 official pages meet deep-content, per-topic source, 3-visual, code, and within-page repetition gates.
+PASS: 781 topic/code blocks; 0 exact duplicates; 0 near-duplicate wording pairs >=0.70.
+PASS: navigation + mastery + official links + light-mode code contrast contracts.
+PASS: 90 pages; 69 official Laravel 13 pages; 83 code samples; 207 visuals; 393 glossary terms.
+ROUND 3 PASS
+=== ROUND 4 ===
+V8 PASS: 69 official pages; 393 glossary terms; full-width/sticky TOC/SVG caret/CSS integrity pass; max deepDive similarity=0.38; max deep-section similarity=0.65 (broadcasting/Bản chất framework — Laravel đang sở hữu responsibility nào? <> notifications/Bản chất framework — Laravel đang sở hữu responsibility nào?).
+GATE 1 PASS: 69/69 official pages; each >=2600 words of structured learning data and >=7 deep sections.
+GATE 2 PASS: 1:1 official-outline walkthrough, per-topic Laravel 13 links, and substantial topic explanations.
+GATE 3 PASS: Learning goals, glossary focus and memory anchors are complete and glossary-linked.
+GATE 4 PASS: Every official page has 2 deep cases: incident/debug + design/review, with evidence, solution, regression thinking and trade-offs.
+GATE 5 PASS: Recall/Explain/Apply + >=10 interview questions + expert checklist on every official page.
+GATE 6 PASS: Every official page has >=3 visual models and >=1 code sample.
+GATE 7 PASS: Readability and boilerplate-leakage gate passes; no explanatory sentence >65 words.
+GATE 8 PASS: 0 exact duplicates and 0 deep-section pairs >=0.75 Jaccard; max=0.63 (cache/Bản chất framework — Laravel đang sở hữu responsibility nào?<->search/Bản chất framework — Laravel đang sở hữu responsibility nào?).
+GATE 9 PASS: 393 glossary terms with substantial unique Vietnamese definitions.
+GATE 10 PASS: Collapsed sidebar, separators, realtime TOC, deep cases, glossary focus, prev/next, light-code contrast and module integrity pass.
+
+ALL V7 QUALITY GATES PASS
+PASS: 69 official pages meet deep-content, per-topic source, 3-visual, code, and within-page repetition gates.
+PASS: 781 topic/code blocks; 0 exact duplicates; 0 near-duplicate wording pairs >=0.70.
+PASS: navigation + mastery + official links + light-mode code contrast contracts.
+PASS: 90 pages; 69 official Laravel 13 pages; 83 code samples; 207 visuals; 393 glossary terms.
+ROUND 4 PASS
+=== ROUND 5 ===
+V8 PASS: 69 official pages; 393 glossary terms; full-width/sticky TOC/SVG caret/CSS integrity pass; max deepDive similarity=0.38; max deep-section similarity=0.65 (broadcasting/Bản chất framework — Laravel đang sở hữu responsibility nào? <> notifications/Bản chất framework — Laravel đang sở hữu responsibility nào?).
+GATE 1 PASS: 69/69 official pages; each >=2600 words of structured learning data and >=7 deep sections.
+GATE 2 PASS: 1:1 official-outline walkthrough, per-topic Laravel 13 links, and substantial topic explanations.
+GATE 3 PASS: Learning goals, glossary focus and memory anchors are complete and glossary-linked.
+GATE 4 PASS: Every official page has 2 deep cases: incident/debug + design/review, with evidence, solution, regression thinking and trade-offs.
+GATE 5 PASS: Recall/Explain/Apply + >=10 interview questions + expert checklist on every official page.
+GATE 6 PASS: Every official page has >=3 visual models and >=1 code sample.
+GATE 7 PASS: Readability and boilerplate-leakage gate passes; no explanatory sentence >65 words.
+GATE 8 PASS: 0 exact duplicates and 0 deep-section pairs >=0.75 Jaccard; max=0.63 (cache/Bản chất framework — Laravel đang sở hữu responsibility nào?<->search/Bản chất framework — Laravel đang sở hữu responsibility nào?).
+GATE 9 PASS: 393 glossary terms with substantial unique Vietnamese definitions.
+GATE 10 PASS: Collapsed sidebar, separators, realtime TOC, deep cases, glossary focus, prev/next, light-code contrast and module integrity pass.
+
+ALL V7 QUALITY GATES PASS
+PASS: 69 official pages meet deep-content, per-topic source, 3-visual, code, and within-page repetition gates.
+PASS: 781 topic/code blocks; 0 exact duplicates; 0 near-duplicate wording pairs >=0.70.
+PASS: navigation + mastery + official links + light-mode code contrast contracts.
+PASS: 90 pages; 69 official Laravel 13 pages; 83 code samples; 207 visuals; 393 glossary terms.
+ROUND 5 PASS
+=== ROUND 6 ===
+V8 PASS: 69 official pages; 393 glossary terms; full-width/sticky TOC/SVG caret/CSS integrity pass; max deepDive similarity=0.38; max deep-section similarity=0.65 (broadcasting/Bản chất framework — Laravel đang sở hữu responsibility nào? <> notifications/Bản chất framework — Laravel đang sở hữu responsibility nào?).
+GATE 1 PASS: 69/69 official pages; each >=2600 words of structured learning data and >=7 deep sections.
+GATE 2 PASS: 1:1 official-outline walkthrough, per-topic Laravel 13 links, and substantial topic explanations.
+GATE 3 PASS: Learning goals, glossary focus and memory anchors are complete and glossary-linked.
+GATE 4 PASS: Every official page has 2 deep cases: incident/debug + design/review, with evidence, solution, regression thinking and trade-offs.
+GATE 5 PASS: Recall/Explain/Apply + >=10 interview questions + expert checklist on every official page.
+GATE 6 PASS: Every official page has >=3 visual models and >=1 code sample.
+GATE 7 PASS: Readability and boilerplate-leakage gate passes; no explanatory sentence >65 words.
+GATE 8 PASS: 0 exact duplicates and 0 deep-section pairs >=0.75 Jaccard; max=0.63 (cache/Bản chất framework — Laravel đang sở hữu responsibility nào?<->search/Bản chất framework — Laravel đang sở hữu responsibility nào?).
+GATE 9 PASS: 393 glossary terms with substantial unique Vietnamese definitions.
+GATE 10 PASS: Collapsed sidebar, separators, realtime TOC, deep cases, glossary focus, prev/next, light-code contrast and module integrity pass.
+
+ALL V7 QUALITY GATES PASS
+PASS: 69 official pages meet deep-content, per-topic source, 3-visual, code, and within-page repetition gates.
+PASS: 781 topic/code blocks; 0 exact duplicates; 0 near-duplicate wording pairs >=0.70.
+PASS: navigation + mastery + official links + light-mode code contrast contracts.
+PASS: 90 pages; 69 official Laravel 13 pages; 83 code samples; 207 visuals; 393 glossary terms.
+ROUND 6 PASS
+=== ROUND 7 ===
+V8 PASS: 69 official pages; 393 glossary terms; full-width/sticky TOC/SVG caret/CSS integrity pass; max deepDive similarity=0.38; max deep-section similarity=0.65 (broadcasting/Bản chất framework — Laravel đang sở hữu responsibility nào? <> notifications/Bản chất framework — Laravel đang sở hữu responsibility nào?).
+GATE 1 PASS: 69/69 official pages; each >=2600 words of structured learning data and >=7 deep sections.
+GATE 2 PASS: 1:1 official-outline walkthrough, per-topic Laravel 13 links, and substantial topic explanations.
+GATE 3 PASS: Learning goals, glossary focus and memory anchors are complete and glossary-linked.
+GATE 4 PASS: Every official page has 2 deep cases: incident/debug + design/review, with evidence, solution, regression thinking and trade-offs.
+GATE 5 PASS: Recall/Explain/Apply + >=10 interview questions + expert checklist on every official page.
+GATE 6 PASS: Every official page has >=3 visual models and >=1 code sample.
+GATE 7 PASS: Readability and boilerplate-leakage gate passes; no explanatory sentence >65 words.
+GATE 8 PASS: 0 exact duplicates and 0 deep-section pairs >=0.75 Jaccard; max=0.63 (cache/Bản chất framework — Laravel đang sở hữu responsibility nào?<->search/Bản chất framework — Laravel đang sở hữu responsibility nào?).
+GATE 9 PASS: 393 glossary terms with substantial unique Vietnamese definitions.
+GATE 10 PASS: Collapsed sidebar, separators, realtime TOC, deep cases, glossary focus, prev/next, light-code contrast and module integrity pass.
+
+ALL V7 QUALITY GATES PASS
+PASS: 69 official pages meet deep-content, per-topic source, 3-visual, code, and within-page repetition gates.
+PASS: 781 topic/code blocks; 0 exact duplicates; 0 near-duplicate wording pairs >=0.70.
+PASS: navigation + mastery + official links + light-mode code contrast contracts.
+PASS: 90 pages; 69 official Laravel 13 pages; 83 code samples; 207 visuals; 393 glossary terms.
+ROUND 7 PASS
+=== ROUND 8 ===
+V8 PASS: 69 official pages; 393 glossary terms; full-width/sticky TOC/SVG caret/CSS integrity pass; max deepDive similarity=0.38; max deep-section similarity=0.65 (broadcasting/Bản chất framework — Laravel đang sở hữu responsibility nào? <> notifications/Bản chất framework — Laravel đang sở hữu responsibility nào?).
+GATE 1 PASS: 69/69 official pages; each >=2600 words of structured learning data and >=7 deep sections.
+GATE 2 PASS: 1:1 official-outline walkthrough, per-topic Laravel 13 links, and substantial topic explanations.
+GATE 3 PASS: Learning goals, glossary focus and memory anchors are complete and glossary-linked.
+GATE 4 PASS: Every official page has 2 deep cases: incident/debug + design/review, with evidence, solution, regression thinking and trade-offs.
+GATE 5 PASS: Recall/Explain/Apply + >=10 interview questions + expert checklist on every official page.
+GATE 6 PASS: Every official page has >=3 visual models and >=1 code sample.
+GATE 7 PASS: Readability and boilerplate-leakage gate passes; no explanatory sentence >65 words.
+GATE 8 PASS: 0 exact duplicates and 0 deep-section pairs >=0.75 Jaccard; max=0.63 (cache/Bản chất framework — Laravel đang sở hữu responsibility nào?<->search/Bản chất framework — Laravel đang sở hữu responsibility nào?).
+GATE 9 PASS: 393 glossary terms with substantial unique Vietnamese definitions.
+GATE 10 PASS: Collapsed sidebar, separators, realtime TOC, deep cases, glossary focus, prev/next, light-code contrast and module integrity pass.
+
+ALL V7 QUALITY GATES PASS
+PASS: 69 official pages meet deep-content, per-topic source, 3-visual, code, and within-page repetition gates.
+PASS: 781 topic/code blocks; 0 exact duplicates; 0 near-duplicate wording pairs >=0.70.
+PASS: navigation + mastery + official links + light-mode code contrast contracts.
+PASS: 90 pages; 69 official Laravel 13 pages; 83 code samples; 207 visuals; 393 glossary terms.
+ROUND 8 PASS
+=== ROUND 9 ===
+V8 PASS: 69 official pages; 393 glossary terms; full-width/sticky TOC/SVG caret/CSS integrity pass; max deepDive similarity=0.38; max deep-section similarity=0.65 (broadcasting/Bản chất framework — Laravel đang sở hữu responsibility nào? <> notifications/Bản chất framework — Laravel đang sở hữu responsibility nào?).
+GATE 1 PASS: 69/69 official pages; each >=2600 words of structured learning data and >=7 deep sections.
+GATE 2 PASS: 1:1 official-outline walkthrough, per-topic Laravel 13 links, and substantial topic explanations.
+GATE 3 PASS: Learning goals, glossary focus and memory anchors are complete and glossary-linked.
+GATE 4 PASS: Every official page has 2 deep cases: incident/debug + design/review, with evidence, solution, regression thinking and trade-offs.
+GATE 5 PASS: Recall/Explain/Apply + >=10 interview questions + expert checklist on every official page.
+GATE 6 PASS: Every official page has >=3 visual models and >=1 code sample.
+GATE 7 PASS: Readability and boilerplate-leakage gate passes; no explanatory sentence >65 words.
+GATE 8 PASS: 0 exact duplicates and 0 deep-section pairs >=0.75 Jaccard; max=0.63 (cache/Bản chất framework — Laravel đang sở hữu responsibility nào?<->search/Bản chất framework — Laravel đang sở hữu responsibility nào?).
+GATE 9 PASS: 393 glossary terms with substantial unique Vietnamese definitions.
+GATE 10 PASS: Collapsed sidebar, separators, realtime TOC, deep cases, glossary focus, prev/next, light-code contrast and module integrity pass.
+
+ALL V7 QUALITY GATES PASS
+PASS: 69 official pages meet deep-content, per-topic source, 3-visual, code, and within-page repetition gates.
+PASS: 781 topic/code blocks; 0 exact duplicates; 0 near-duplicate wording pairs >=0.70.
+PASS: navigation + mastery + official links + light-mode code contrast contracts.
+PASS: 90 pages; 69 official Laravel 13 pages; 83 code samples; 207 visuals; 393 glossary terms.
+ROUND 9 PASS
+=== ROUND 10 ===
+V8 PASS: 69 official pages; 393 glossary terms; full-width/sticky TOC/SVG caret/CSS integrity pass; max deepDive similarity=0.38; max deep-section similarity=0.65 (broadcasting/Bản chất framework — Laravel đang sở hữu responsibility nào? <> notifications/Bản chất framework — Laravel đang sở hữu responsibility nào?).
+GATE 1 PASS: 69/69 official pages; each >=2600 words of structured learning data and >=7 deep sections.
+GATE 2 PASS: 1:1 official-outline walkthrough, per-topic Laravel 13 links, and substantial topic explanations.
+GATE 3 PASS: Learning goals, glossary focus and memory anchors are complete and glossary-linked.
+GATE 4 PASS: Every official page has 2 deep cases: incident/debug + design/review, with evidence, solution, regression thinking and trade-offs.
+GATE 5 PASS: Recall/Explain/Apply + >=10 interview questions + expert checklist on every official page.
+GATE 6 PASS: Every official page has >=3 visual models and >=1 code sample.
+GATE 7 PASS: Readability and boilerplate-leakage gate passes; no explanatory sentence >65 words.
+GATE 8 PASS: 0 exact duplicates and 0 deep-section pairs >=0.75 Jaccard; max=0.63 (cache/Bản chất framework — Laravel đang sở hữu responsibility nào?<->search/Bản chất framework — Laravel đang sở hữu responsibility nào?).
+GATE 9 PASS: 393 glossary terms with substantial unique Vietnamese definitions.
+GATE 10 PASS: Collapsed sidebar, separators, realtime TOC, deep cases, glossary focus, prev/next, light-code contrast and module integrity pass.
+
+ALL V7 QUALITY GATES PASS
+PASS: 69 official pages meet deep-content, per-topic source, 3-visual, code, and within-page repetition gates.
+PASS: 781 topic/code blocks; 0 exact duplicates; 0 near-duplicate wording pairs >=0.70.
+PASS: navigation + mastery + official links + light-mode code contrast contracts.
+PASS: 90 pages; 69 official Laravel 13 pages; 83 code samples; 207 visuals; 393 glossary terms.
+ROUND 10 PASS
